@@ -6,27 +6,31 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/repo-cards.svg" alt="Five featured projects" width="100%">
+<img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/selected-repos-header.svg" alt="Selected repositories" width="100%">
 
 <div align="center">
+<a href="https://github.com/yaishwarya2-lang/aeromate-v2"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/aeromate-v2.svg" alt="Open aeromate-v2 repository" width="49%"></a> <a href="https://github.com/yaishwarya2-lang/mcp-flight-agent"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/mcp-flight-agent.svg" alt="Open mcp-flight-agent repository" width="49%"></a><br><br>
+<a href="https://github.com/yaishwarya2-lang/Minutes2Tasks"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/minutes2tasks.svg" alt="Open Minutes2Tasks repository" width="49%"></a> <a href="https://github.com/yaishwarya2-lang/interview-practice-call-coach"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/interview-practice-call-coach.svg" alt="Open interview-practice-call-coach repository" width="49%"></a><br><br>
+</div>
 
-[![AeroMate v2](https://img.shields.io/badge/01-aeromate--v2-f5a400?style=for-the-badge)](https://github.com/yaishwarya2-lang/aeromate-v2) [![MCP Flight Agent](https://img.shields.io/badge/02-mcp--flight--agent-60a5fa?style=for-the-badge)](https://github.com/yaishwarya2-lang/mcp-flight-agent) [![Minutes2Tasks](https://img.shields.io/badge/03-Minutes2Tasks-34d399?style=for-the-badge)](https://github.com/yaishwarya2-lang/Minutes2Tasks) [![Interview Coach](https://img.shields.io/badge/04-interview--practice--call--coach-fb7185?style=for-the-badge)](https://github.com/yaishwarya2-lang/interview-practice-call-coach) [![RAG Agent](https://img.shields.io/badge/05-rag--agent--n8n-c084fc?style=for-the-badge)](https://github.com/yaishwarya2-lang/rag-agent-n8n)
-
+<div align="left">
+<a href="https://github.com/yaishwarya2-lang/rag-agent-n8n"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/rag-agent-n8n.svg" alt="Open rag-agent-n8n repository" width="49%"></a>
 </div>
 
 <img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/contribution-header.svg" alt="Contribution activity section" width="100%">
 
 <div align="center">
-
 <img src="https://ghchart.rshah.org/34d399/yaishwarya2-lang" alt="GitHub contribution calendar for yaishwarya2-lang" width="100%">
-
 </div>
 
 <img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/tech-stack-header.svg" alt="Tech stack section" width="100%">
 
 <div align="center">
 
-[![Anthropic Claude](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.anthropic.com/claude) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/) [![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/) [![MCP](https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io/) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.org/) <a href="https://grok.com/"><img src="https://grok.com/images/favicon.svg" width="22" height="22" alt="Grok logo"></a> <a href="https://grok.com/"><img src="https://img.shields.io/badge/Grok-111111?style=for-the-badge" alt="Grok"></a>
+![Languages](https://img.shields.io/badge/LANGUAGES-2b3039?style=for-the-badge) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)<br>
+![AI & Models](https://img.shields.io/badge/AI_%26_MODELS-2b3039?style=for-the-badge) [![Anthropic Claude](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.anthropic.com/claude) <a href="https://grok.com/"><img src="https://grok.com/images/favicon.svg" width="22" height="22" alt="Grok logo"></a> [![Grok](https://img.shields.io/badge/Grok-111111?style=for-the-badge)](https://grok.com/)<br>
+![App & Workflow](https://img.shields.io/badge/APP_%26_WORKFLOW-2b3039?style=for-the-badge) [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/) [![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/)<br>
+![Protocols & Messaging](https://img.shields.io/badge/PROTOCOLS_%26_MESSAGING-2b3039?style=for-the-badge) [![MCP](https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io/) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.org/)
 
 </div>
 
