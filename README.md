@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/boarding-pass.svg" alt="Aisshwarya Yadav GitHub profile card" width="100%">
+<img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/boarding-pass.svg?v=2" alt="Aisshwarya Yadav GitHub profile card" width="100%">
 
 [![GitHub](https://img.shields.io/badge/GitHub-yaishwarya2--lang-181717?style=for-the-badge&logo=github)](https://github.com/yaishwarya2-lang) [![Projects](https://img.shields.io/badge/Projects-4-f5a400?style=for-the-badge)](https://github.com/yaishwarya2-lang?tab=repositories)
 
