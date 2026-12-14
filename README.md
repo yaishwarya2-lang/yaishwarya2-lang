@@ -7,5 +7,3 @@
 </div>
 
 <img src="./assets/repo-cards.svg" alt="Selected repositories and contribution activity" width="100%">
-
-**Transit & Boarding Pass skin · made with [GitSkins](https://github.com/yaishwarya2-lang)**
