@@ -14,5 +14,6 @@
 
 </div>
 
-**AI product builder · Product Owner · Business Analyst · Indore**  
+**AI Product Manager · 9+ years experience · Indore, India · Cleanest city in India**  
 [LinkedIn](https://www.linkedin.com/in/aisshwaryayadav24) · [Email](mailto:yaishwarya2@gmail.com)
+
