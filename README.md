@@ -1,34 +1,22 @@
 <div align="center">
 
-# Aisshwarya Yadav
-
-### I turn real-world problems into practical AI products.
-
-**Product Owner · Business Analyst · AI Project Builder**
-9+ years connecting business needs, users, and technology
+<img src="./assets/boarding-pass.svg" alt="Boarding pass: Aisshwarya Yadav, Product Owner, Business Analyst and AI builder from Indore" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aisshwaryayadav24)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yaishwarya2@gmail.com)
-[![Indore, India](https://img.shields.io/badge/Indore-India-4B5563?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/yaishwarya2-lang)
+[![Open to AI PM roles](https://img.shields.io/badge/Open_to-AI_PM_roles-F59E0B?style=for-the-badge)](https://www.linkedin.com/in/aisshwaryayadav24)
 
 </div>
 
----
-
-## 👋 About me
+## 🧭 Flight plan
 
 I combine product discovery and delivery experience with hands-on building of LLM, RAG and agent workflows. I don't build AI for its own sake. Every project starts with a user problem, a clear scope, and a plan for how to tell whether it works.
 
-| 🎯 Product | 🤖 AI builder | 🤝 Delivery |
-|---|---|---|
-| Discovery, PRDs, user stories, backlog prioritization | RAG, agents, MCP, tool use, human-in-the-loop design | Agile/Scrum, UAT, release planning, stakeholder alignment |
+<img src="./assets/repo-cards.svg" alt="Selected repositories: aeromate-v2, mcp-flight-agent, Minutes2Tasks, interview-practice-call-coach" width="100%">
 
----
+**Code:** [aeromate-v2](https://github.com/yaishwarya2-lang/aeromate-v2) · [mcp-flight-agent](https://github.com/yaishwarya2-lang/mcp-flight-agent) · [Minutes2Tasks](https://github.com/yaishwarya2-lang/Minutes2Tasks) · [interview-practice-call-coach](https://github.com/yaishwarya2-lang/interview-practice-call-coach)
 
-## ✨ AI projects I've built
-
-### ✈️ AeroMate: an MCP flight-booking agent with human approval
-*My most recent project, built on the Model Context Protocol.*
+## ✈️ AeroMate: an MCP flight-booking agent with human approval
 
 A traveler searches for flights, the agent compares live options and recommends one, and **no booking runs until the traveler explicitly approves it**.
 
@@ -46,37 +34,17 @@ flowchart LR
 - **Why it matters:** an agent that can take consequential actions needs a checkpoint. The approval gate intercepts the booking tool before it executes.
 - **Why MCP:** tools live in a separate server, so reasoning (the agent) and capability (the tools) stay independent, and new data sources can be added without touching the agent.
 - **Product decisions:** moved from mock data to live prices, chose a guided form over free chat for structured search, and documented the real build problems and how I fixed them.
-- **Built with:** Anthropic Claude · Model Context Protocol · Python · Streamlit · Sky-Scrapper API
+- **v2 adds:** memory for traveler preferences, a second MCP server, a planner that chains tools, tiered approvals and an audit log of every action.
 
-[▶ Try the live app](https://yaishwarya2-lang-mcp-flight-agent-app-pgv6on.streamlit.app/) · [💻 View the code](https://github.com/yaishwarya2-lang/mcp-flight-agent)
+[▶ Try the live app (v1)](https://yaishwarya2-lang-mcp-flight-agent-app-pgv6on.streamlit.app/) · [💻 v1 code](https://github.com/yaishwarya2-lang/mcp-flight-agent) · [💻 v2 code](https://github.com/yaishwarya2-lang/aeromate-v2)
 
----
+## 📚 More projects
 
-### 📚 BrewLight RAG Agent
-*Answers grounded in company documents.*
+**BrewLight RAG Agent.** Ask questions about company documents and get answers based on retrieved content. It says "I don't know" when the sources don't support an answer, instead of guessing. Built with n8n, Pinecone and Google Gemini.
+[📖 Case study](https://yaishwarya2-lang.github.io/rag-agent-n8n/) · [💻 Code](https://github.com/yaishwarya2-lang/rag-agent-n8n)
 
-Ask questions about company documents and get answers based on retrieved content. The workflow says "I don't know" when the sources don't support an answer, instead of guessing.
-
-- **Built with:** n8n · Pinecone · Google Gemini
-
-[📖 Read the case study](https://yaishwarya2-lang.github.io/rag-agent-n8n/) · [💻 View the code](https://github.com/yaishwarya2-lang/rag-agent-n8n)
-
----
-
-### 🎙️ PracticeLab AI: voice interview coach
-*Practice interviews out loud and get feedback.*
-
-Generates role-specific interview questions, listens to spoken answers, and uses AI to highlight strengths and areas to improve. Includes a deployed demo, an architecture diagram and a walkthrough.
-
-[📖 Read the case study](https://yaishwarya2-lang.github.io/interview-practice-call-coach/) · [💻 View the code](https://github.com/yaishwarya2-lang/interview-practice-call-coach)
-
----
-
-## 🔭 What I'm working on next
-
-**AeroMate v2** extends the flight agent with memory for traveler preferences, a second MCP server, a planner that chains tools, tiered approvals, and an audit log of every action.
-
----
+**PracticeLab AI.** A voice interview coach that generates role-specific questions, listens to spoken answers, and highlights strengths and areas to improve. Includes a deployed demo, architecture diagram and walkthrough.
+[📖 Case study](https://yaishwarya2-lang.github.io/interview-practice-call-coach/) · [💻 Code](https://github.com/yaishwarya2-lang/interview-practice-call-coach)
 
 ## 🧠 Product and delivery experience
 
@@ -85,8 +53,6 @@ Across 9+ years in product ownership, business analysis, project management and 
 **Domains:** Adobe Experience Manager and content management · EDI · ERP and SAP Business One · e-commerce · business chat applications
 
 **Product practice:** requirements discovery · user stories · PRDs and BRDs · process mapping · backlog prioritization · Agile/Scrum · UAT · release planning · stakeholder alignment
-
----
 
 ## 🛠️ Tools I work with
 
@@ -99,13 +65,9 @@ Across 9+ years in product ownership, business analysis, project management and 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
----
+## 📬 Ready for departure?
 
-## 📬 Let's connect
-
-I'm interested in **AI product manager, product owner, and business analyst** roles where AI is applied to real workflows.
-
-Explore a project and say hello. I'd love to hear how you decide when an AI agent needs a human in the loop.
+I'm interested in **AI product manager, product owner, and business analyst** roles where AI is applied to real workflows. Explore a project and say hello. I'd love to hear how you decide when an AI agent needs a human in the loop.
 
 <div align="center">
 
