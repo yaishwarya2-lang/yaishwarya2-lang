@@ -10,7 +10,7 @@
 
 <div align="center">
 <a href="https://github.com/yaishwarya2-lang/aeromate-v2"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/aeromate-v2.svg" alt="Open aeromate-v2 repository" width="49%"></a> <a href="https://github.com/yaishwarya2-lang/mcp-flight-agent"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/mcp-flight-agent.svg" alt="Open mcp-flight-agent repository" width="49%"></a><br><br>
-<a href="https://github.com/yaishwarya2-lang/Minutes2Tasks"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/minutes2tasks.svg" alt="Open Minutes2Tasks repository" width="49%"></a> <a href="https://github.com/yaishwarya2-lang/interview-practice-call-coach"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/interview-practice-call-coach.svg" alt="Open interview-practice-call-coach repository" width="49%"></a><br><br>
+<a href="https://github.com/yaishwarya2-lang/interview-practice-call-coach"><img src="https://raw.githubusercontent.com/yaishwarya2-lang/yaishwarya2-lang/main/assets/project-cards/interview-practice-call-coach.svg" alt="Open interview-practice-call-coach repository" width="49%"></a><br><br>
 </div>
 
 <div align="left">
