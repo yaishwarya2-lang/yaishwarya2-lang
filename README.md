@@ -14,6 +14,6 @@
 
 </div>
 
-**AI Product Manager · 9+ year's experience · India **  
+**AI Product Manager · 9+ years experience · India**  
 [LinkedIn](https://www.linkedin.com/in/aisshwaryayadav24) · [Email](mailto:yaishwarya2@gmail.com)
 
