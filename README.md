@@ -18,7 +18,7 @@
 
 <div align="center">
 
-<img src="https://ghchart.xqsit94.in/dark:34d399/yaishwarya2-lang" alt="GitHub contribution calendar for yaishwarya2-lang" width="100%">
+<img src="https://ghchart.rshah.org/34d399/yaishwarya2-lang" alt="GitHub contribution calendar for yaishwarya2-lang" width="100%">
 
 </div>
 
@@ -32,4 +32,5 @@
 
 **AI Product Manager · 9+ years experience · India**  
 [LinkedIn](https://www.linkedin.com/in/aisshwaryayadav24) · [Email](mailto:yaishwarya2@gmail.com)
+
 
